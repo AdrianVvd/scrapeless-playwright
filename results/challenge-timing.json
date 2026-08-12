@@ -1,0 +1,40 @@
+{
+  "url": "https://www.g2.com/categories/crm",
+  "settled": {
+    "at_second": 7.4,
+    "html_bytes": 85901,
+    "title": "Best CRM Software: User Reviews from August 2026",
+    "navigating": false,
+    "looks_like_interstitial": false
+  },
+  "timeline": [
+    {
+      "at_second": 0.3,
+      "html_bytes": 2551,
+      "title": "g2.com",
+      "navigating": false,
+      "looks_like_interstitial": true
+    },
+    {
+      "at_second": 2.5,
+      "html_bytes": 2551,
+      "title": "g2.com",
+      "navigating": false,
+      "looks_like_interstitial": true
+    },
+    {
+      "at_second": 5.1,
+      "html_bytes": null,
+      "title": "<navigating>",
+      "navigating": true,
+      "looks_like_interstitial": false
+    },
+    {
+      "at_second": 7.4,
+      "html_bytes": 85901,
+      "title": "Best CRM Software: User Reviews from August 2026",
+      "navigating": false,
+      "looks_like_interstitial": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "scrapeless-playwright",
+  "version": "1.0.0",
+  "description": "Playwright against the Scrapeless anti-detection cloud browser over CDP.",
+  "type": "module",
+  "scripts": {
+    "hello": "node 01-hello-cdp.mjs",
+    "challenge": "node 02-wait-for-challenge.mjs",
+    "extract": "node 03-extract-listings.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  },
+  "engines": {
+    "node": ">=18.3.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "playwright",
+    "web-scraping",
+    "browser-automation",
+    "headless-browser",
+    "anti-detect-browser",
+    "cdp",
+    "scrapeless"
+  ]
+}

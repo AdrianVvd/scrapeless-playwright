@@ -1,0 +1,3 @@
+# The browser runs in the cloud, so no Chromium download is needed —
+# you do NOT need to run `playwright install`.
+playwright>=1.40

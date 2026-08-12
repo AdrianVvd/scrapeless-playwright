@@ -1,0 +1,40 @@
+{
+  "name": "scrapeless-playwright",
+  "description": "Run Playwright against the Scrapeless anti-detection cloud browser over CDP \u2014 real Chromium, clean fingerprints, residential egress, no local browser download.",
+  "homepage": "https://www.scrapeless.com/en/product/scraping-browser",
+  "topics": [
+    "playwright",
+    "web-scraping",
+    "browser-automation",
+    "headless-browser",
+    "anti-detect-browser",
+    "cdp",
+    "cloud-browser",
+    "scrapeless"
+  ],
+  "license": "MIT",
+  "related_product": "scraping-browser",
+  "use_case": "Playwright automation against protected targets without a local browser or proxy fleet",
+  "target_keywords": [
+    "playwright cloud browser",
+    "playwright anti detect",
+    "playwright cdp remote browser",
+    "playwright web scraping",
+    "playwright proxy"
+  ],
+  "blog_links": [
+    "https://www.scrapeless.com/en/blog/playwright-scraping-browser",
+    "https://www.scrapeless.com/en/blog/block-resources-playwright-scraping-browser",
+    "https://www.scrapeless.com/en/blog/playwright-proxy",
+    "https://www.scrapeless.com/en/blog/playwright-vs-selenium"
+  ],
+  "verified": {
+    "date": "2026-08-11",
+    "surface": "wss://browser.scrapeless.com/browser over CDP (Playwright connect_over_cdp / connectOverCDP)",
+    "evidence": "all 6 examples run live (3 Python + 3 Node); fingerprint, challenge-timing and listing fixtures committed under results/; set_viewport_size no-op confirmed (2560x1408 unchanged after requesting 1280x800)",
+    "notes": "playwright-core verified at 1.60.0 via an existing local copy; package.json declares ^1.49.0. yellowpages.com returned a Cloudflare block through the same session that rendered g2.com fully."
+  },
+  "disposition": "partially-overlaps-existing",
+  "overlaps": "https://github.com/scraperapigather/scrapeless-scraping-browser",
+  "rationale": "That repo already ships playwright-connect.js, puppeteer-connect.js, cloudflare-challenge.js, custom-fingerprint.js and proxies.js, and scraperapigather/scrapeless-examples duplicates the same five files again. Publishing this as-is would make a third copy. Additive here: full Python parity, the measured challenge-timing example (2,551-byte interstitial -> 85,901 bytes at t=7.4s), and the confirmed set_viewport_size no-op. Missing here vs theirs: proxies and custom-fingerprint examples, and the SDK solveCaptcha path (now referenced in the README). Recommended: merge the Python side and the challenge-timing example into scrapeless-scraping-browser and drop this repo, OR absorb their proxies/fingerprint examples into this one and retire theirs."
+}
