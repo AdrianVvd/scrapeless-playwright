@@ -105,7 +105,7 @@ await cdp.solveCaptcha({ timeout: 60000 });
 await page.waitForSelector('<a selector only the real content has>');
 ```
 
-That is the better path when you know a content selector to wait on. This repo polls on page size instead, because it keeps the examples dependency-free (`playwright-core` only, no SDK) and works on targets where you do not yet know a stable selector. See the official example in [`scraperapigather/scrapeless-scraping-browser`](https://github.com/scraperapigather/scrapeless-scraping-browser/blob/main/examples/cloudflare-challenge.js).
+That is the better path when you know a content selector to wait on. This repo polls on page size instead, because it keeps the examples dependency-free (`playwright-core` only, no SDK) and works on targets where you do not yet know a stable selector. See the official example in [`scraperapigather/scrapeless-scraping-browser`](https://github.com/scraperapigather/scrapeless-scraping-browser/blob/master/examples/cloudflare-challenge.js).
 
 ### 3. Structured extraction
 
